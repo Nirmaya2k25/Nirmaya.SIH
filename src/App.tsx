@@ -29,7 +29,7 @@ const App = () => (
                 <SidebarTrigger className="h-8 w-8" />
                 <div className="flex items-center gap-2">
                   <div className="text-sm text-muted-foreground">
-                    Atmaj is gay
+                    Atmaj is not gay
                   </div>
                 </div>
               </header>
